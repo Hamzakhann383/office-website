@@ -1,164 +1,254 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    
-    <title>HK Office</title>
-<link rel="icon" type="image/png" href="images/favicon.png">
-<meta name="description" content="HK Office provides professional Web Design, Web Development, IT Support, and Digital Solutions.">
 
-<meta name="keywords" content="HK Office, Web Design, Web Development, IT Solutions, Pakistan">
-<meta name="google-site-verification" content="C3-a3QYzX7l6trS14WvB-Z-2zo_FWzs9A96Pvjz11JU" />
-<meta charset="UTF-8">
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HK Office</title>
 
+    <title>HK Office | Professional Web Design & IT Solutions</title>
+<meta name="google-site-verification" content="C3-a3QYzX7l6trS14
+    <meta name="description" content="HK Office provides Professional Web Design, Web Development and IT Solutions.">
+    <meta name="keywords" content="HK Office, Web Design, Web Development, IT Solutions, Pakistan">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="icon" type="image/png" href="images/hk-logo.png">
 </head>
+
 <body>
 
-<header>
-    <nav>
-        <div class="logo">HK Office</div>
+<!-- ================= HEADER ================= -->
 
-        <ul>
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            HK Office
+        </div>
+
+        <ul class="nav-links">
+
             <li><a href="#home">Home</a></li>
+
             <li><a href="#about">About</a></li>
+
             <li><a href="#services">Services</a></li>
+
             <li><a href="#portfolio">Portfolio</a></li>
+
             <li><a href="#contact">Contact</a></li>
+
         </ul>
-        <button id="themeToggle" class="theme-btn">🌙</button>
+
+        <button id="theme-toggle">
+            🌙
+        </button>
 
     </nav>
+
 </header>
+
+
+
+<!-- ================= HERO ================= -->
 
 <section id="home" class="hero">
 
-    <div class="hero-content">
+    <div class="hero-content"
+         data-aos="zoom-in"
+         data-aos-duration="1200">
 
-        <h1>Welcome to HK Office</h1>
+        <h1>
+            Welcome to HK Office
+        </h1>
 
-        <h2>Professional Web Design & IT Solutions</h2>
+        <h2>
+            Professional Web Design & IT Solutions
+        </h2>
 
         <p>
-            We create modern, responsive and professional websites
-            that help your business grow online.
+            We create modern, responsive and high-quality websites
+            that help businesses grow online.
         </p>
 
-        <a href="#services" class="btn">🚀 Get Started</a>
+        <div class="hero-buttons">
 
-<a href="#contact" class="btn btn2">📞 Contact Us</a>
+            <a href="#services" class="btn">
+                <i class="fas fa-rocket"></i>
+                Get Started
+            </a>
+
+            <a href="#contact" class="btn btn2">
+                <i class="fas fa-phone"></i>
+                Contact Us
+            </a>
+
+        </div>
+
     </div>
 
 </section>
+<!-- ================= ABOUT ================= -->
 
-<section id="services" class="services">
-
-    <h2>Our Services</h2>
-
-    <div class="service-box">
-
-        <div class="card">
-    <div class="icon">🌐</div>
-    <h3>Web Design</h3>
-    <p>Modern, responsive and SEO-friendly websites for businesses.</p>
-    <a href="#contact" class="service-btn">Learn More →</a>
-</div>
-
-        <div class="card">
-    <div class="icon">☁️</div>
-    <h3>IT Solutions</h3>
-    <p>Complete IT solutions and technical support for businesses and startups.</p>
-    <a href="#contact" class="service-btn">Learn More →</a>
-</div>
-
-        <div class="card">
-    <div class="icon">💻</div>
-    <h3>Web Development</h3>
-    <p>Custom, fast and secure websites built with modern technologies.</p>
-    <a href="#contact" class="service-btn">Learn More →</a>
-</div>
-
-</section>
 <section id="about" class="about">
 
-    <div class="about-container">
+    <div class="container">
 
-        <!-- Left Side -->
-        <div class="about-image">
+        <div class="about-image" data-aos="fade-right">
             <img src="images/about.jpg" alt="HK Office">
-            
         </div>
 
-        <!-- Right Side -->
-        <div class="about-content">
+        <div class="about-content" data-aos="fade-left">
 
             <h2>About HK Office</h2>
 
             <p>
                 HK Office is a professional Web Design & IT Solutions company.
-                We specialize in creating modern, responsive and high-performance
-                websites that help businesses establish a strong online presence
-                and grow successfully.
+                We build modern, responsive and high-performance websites for businesses.
             </p>
 
-            <div class="about-features">
+            <p>
+                Our goal is to help businesses grow online with beautiful design,
+                fast performance and reliable support.
+            </p>
 
-                <div class="feature">✔ Professional Web Design</div>
-
-                <div class="feature">✔ Responsive Development</div>
-
-                <div class="feature">✔ Fast Delivery</div>
-
-                <div class="feature">✔ 24/7 Client Support</div>
-
-            </div>
-
-            <a href="#contact" class="btn">Learn More</a>
+            <a href="#services" class="btn">
+                Learn More
+            </a>
 
         </div>
 
     </div>
 
 </section>
+
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="services">
+
+    <h2 data-aos="fade-up">Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
+
+            <i class="fas fa-laptop-code"></i>
+
+            <h3>Web Design</h3>
+
+            <p>
+                Modern, attractive and responsive website designs.
+            </p>
+
+        </div>
+
+
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+
+            <i class="fas fa-code"></i>
+
+            <h3>Web Development</h3>
+
+            <p>
+                Fast, secure and professional websites using modern technologies.
+            </p>
+
+        </div>
+
+
+        <div class="card" data-aos="fade-up" data-aos-delay="500">
+
+            <i class="fas fa-headset"></i>
+
+            <h3>IT Solutions</h3>
+
+            <p>
+                Professional IT support and digital solutions for your business.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= COUNTERS ================= -->
+
+<section class="counters">
+
+    <div class="counter-box" data-aos="fade-up">
+        <h2 class="counter" data-target="50">0</h2>
+        <p>Projects Completed</p>
+    </div>
+
+    <div class="counter-box" data-aos="fade-up" data-aos-delay="150">
+        <h2 class="counter" data-target="40">0</h2>
+        <p>Happy Clients</p>
+    </div>
+
+    <div class="counter-box" data-aos="fade-up" data-aos-delay="300">
+        <h2 class="counter" data-target="2">0</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="counter-box" data-aos="fade-up" data-aos-delay="450">
+        <h2 class="counter" data-target="24">0</h2>
+        <p>24/7 Support</p>
+    </div>
+
+</section>
+
+
+
+<!-- ================= PORTFOLIO ================= -->
+
 <section id="portfolio" class="portfolio">
 
-    <h2>Our Portfolio</h2>
+    <h2 data-aos="fade-up">Our Portfolio</h2>
 
-    <div class="portfolio-box">
+    <div class="cards">
 
-        <div class="portfolio-card">
-            <img src="images/business.jpg" alt="Business Website"loading="lazy">
-            <div class="portfolio-content">
-                <h3>Business Website</h3>
-                <p>Modern responsive website for companies and businesses.</p>
+        <div class="card" data-aos="fade-up" data-aos-delay="100">
 
-                <a href="#" class="btn">View Project</a>
-            </div>
+            <img src="images/business.jpg" alt="Business Website">
+
+            <h3>Business Website</h3>
+
+            <p>Professional website for business growth.</p>
+
         </div>
 
-        <div class="portfolio-card">
-            <img src="images/ecommerce.jpg" alt="E-Commerce"loading="lazy">
-            <div class="portfolio-content">
-                <h3>E-Commerce Store</h3>
-                <p>Professional online shopping website with secure checkout.</p>
 
-                <a href="#" class="btn">View Project</a>
-            </div>
+        <div class="card" data-aos="fade-up" data-aos-delay="300">
+
+            <img src="images/ecommerce.jpg" alt="E-Commerce Website">
+
+            <h3>E-Commerce Store</h3>
+
+            <p>Modern online shopping website.</p>
+
         </div>
 
-        <div class="portfolio-card">
-            <img src="images/portfolio.jpg" alt="Portfolio"loading="lazy">
 
-            <div class="portfolio-content">
-                <h3>Portfolio Website</h3>
-                <p>Beautiful portfolio website for freelancers and agencies.</p>
+        <div class="card" data-aos="fade-up" data-aos-delay="500">
 
-                <a href="#" class="btn">View Project</a>
-            </div>
+            <img src="images/portfolio.jpg" alt="Portfolio Website">
+
+            <h3>Portfolio Website</h3>
+
+            <p>Professional portfolio for freelancers and businesses.</p>
+
         </div>
 
     </div>
@@ -166,166 +256,224 @@
 </section>
 
 
+
+<!-- ================= WHY CHOOSE US ================= -->
 
 <section class="why-us">
 
-    <h2>Why Choose HK Office?</h2>
+    <h2 data-aos="fade-up">Why Choose HK Office?</h2>
 
-    <div class="service-box">
+    <div class="cards">
 
-        <div class="card">
-            <h3>⚡ Fast Delivery</h3>
-            <p>We deliver professional websites quickly and efficiently.</p>
+        <div class="card" data-aos="zoom-in">
+            <i class="fas fa-bolt"></i>
+            <h3>Fast Delivery</h3>
+            <p>We always deliver projects on time.</p>
         </div>
 
-        <div class="card">
-            <h3>🎨 Modern Design</h3>
-            <p>Beautiful, responsive and user-friendly web designs.</p>
+        <div class="card" data-aos="zoom-in" data-aos-delay="150">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Trusted Service</h3>
+            <p>Reliable and secure web solutions.</p>
         </div>
 
-        <div class="card">
-            <h3>🛠️ 24/7 Support</h3>
-            <p>We provide continuous support for our clients.</p>
-        </div>
-
-    </div>
-
-</section>
-<section id="testimonials" class="testimonials">
-
-    <h2>What Our Clients Say</h2>
-
-    <div class="testimonial-box">
-
-        <div class="testimonial-card">
-            <p>
-                "HK Office created an amazing business website for our company.
-                Highly recommended!"
-            </p>
-
-            <h3>⭐⭐⭐⭐⭐</h3>
-            <span>Ali Khan</span>
-            <span class="client-role">CEO, AK Solutions</span>
-        </div>
-
-        <div class="testimonial-card">
-            <p>
-                "Professional team, fast delivery and beautiful design.
-                Excellent service."
-            </p>
-
-            <h3>⭐⭐⭐⭐⭐</h3>
-            <span>Ahmed Raza</span>
-            <span class="client-role">Founder, AR Tech</span>
-        </div>
-
-        <div class="testimonial-card">
-            <p>
-                "Our online store looks fantastic.
-                Great communication and support."
-            </p>
-
-            <h3>⭐⭐⭐⭐⭐</h3>
-            <span>Sarah Ahmed</span>
-            <span class="client-role">Marketing Manager</span>
+        <div class="card" data-aos="zoom-in" data-aos-delay="300">
+            <i class="fas fa-users"></i>
+            <h3>24/7 Support</h3>
+            <p>Friendly support whenever you need help.</p>
         </div>
 
     </div>
 
 </section>
+
+
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section class="testimonials">
+
+    <h2 data-aos="fade-up">What Our Clients Say</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card" data-aos="fade-up">
+
+            <p>
+                "HK Office created a beautiful and professional website for our company."
+            </p>
+
+            <h3>Ahmed Khan</h3>
+
+            <span>Business Owner</span>
+
+        </div>
+
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+
+            <p>
+                "Excellent quality, fast delivery and outstanding support."
+            </p>
+
+            <h3>Ali Raza</h3>
+
+            <span>Freelancer</span>
+
+        </div>
+
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+
+            <p>
+                "Highly recommended for web design and IT services."
+            </p>
+
+            <h3>Usman Malik</h3>
+
+            <span>Client</span>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= CONTACT ================= -->
+
 <section id="contact" class="contact">
 
-    <h2>Contact Us</h2>
+    <h2 data-aos="fade-up">Contact Us</h2>
 
-    <p class="contact-text">
-        Have a project in mind? We'd love to hear from you.
-        Fill out the form and we'll get back to you as soon as possible.
-    </p>
+    <div class="contact-container">
 
-    <form class="contact-form" action="https://formsubmit.co/hamzu12341234@gmail.com" method="POST">
+        <form action="https://formspree.io/f/xzzvogjp" method="POST" data-aos="fade-right">
 
-        <input type="text" name="name" placeholder="👤 Full Name" required>
+            <input type="text" name="name" placeholder="Your Name" required>
 
-        <input type="email" name="email" placeholder="📧 Email Address" required>
+            <input type="email" name="email" placeholder="Your Email" required>
 
-        <input type="text" name="phone" placeholder="📱 Phone Number">
+            <input type="tel" name="phone" placeholder="Your Phone">
 
-        <div class="input-box">
-            <label>Subject</label>
-            <input type="text" name="subject" placeholder="📝 Website Design / IT Support">
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+
+        </form>
+
+        <div class="contact-info" data-aos="fade-left">
+
+            <h3>Get In Touch</h3>
+
+            <p><i class="fas fa-map-marker-alt"></i> Pakistan</p>
+            <p><i class="fas fa-envelope"></i> info@hkoffice.com</p>
+            <p><i class="fas fa-phone"></i> +92 300 9348999</p>
+
+            <div class="map">
+                <iframe
+                    src="https://www.google.com/maps?q=Pakistan&output=embed"
+                    width="100%"
+                    height="250"
+                    style="border:0;border-radius:15px;"
+                    loading="lazy">
+                </iframe>
+            </div>
+
         </div>
 
-        <textarea name="message" placeholder="💬 Write your message here..." rows="6" required></textarea>
-
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_subject" value="New HK Office Website Inquiry">
-
-        <button type="submit" class="btn">🚀 Send Message</button>
-
-    </form>
+    </div>
 
 </section>
 
 
 
+<!-- ================= FOOTER ================= -->
 
-<footer class="footer">
+<footer>
 
     <div class="footer-container">
 
-        <!-- Company Box -->
         <div class="footer-box">
-
-            <div class="footer-logo">
-                <img src="images/hk-logo.png" alt="HK Office Logo">
-                <h2>HK Office</h2>
-            </div>
-
+            <h3>HK Office</h3>
             <p>
-                We build modern, responsive and high-performance websites
-                that help businesses establish a strong online presence
-                and grow with confidence.
+                Professional Web Design & IT Solutions.
+                We create modern and responsive websites for businesses.
             </p>
-
         </div>
 
-        <!-- Quick Links Box -->
         <div class="footer-box">
 
             <h3>Quick Links</h3>
 
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-<div class="social-icons">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-    <a href="#"><i class="fab fa-facebook-f"></i></a>
+        </div>
 
-    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <div class="footer-box">
 
-    <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <h3>Services</h3>
 
-    <a href="#"><i class="fab fa-youtube"></i></a>
+            <ul>
+                <li>Web Design</li>
+                <li>Web Development</li>
+                <li>IT Solutions</li>
+                <li>Website Maintenance</li>
+            </ul>
 
-</div>
+        </div>
+
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>📍 Pakistan</p>
+            <p>📧 info@hkoffice.com</p>
+            <p>📞 +92 300 9348999</p>
+
         </div>
 
     </div>
 
     <div class="footer-bottom">
-        © 2026 HK Office. All Rights Reserved.
+        <p>© 2026 HK Office. All Rights Reserved.</p>
     </div>
 
 </footer>
-<a href="https://wa.me/923009348999" class="whatsapp" target="_blank">
+
+
+
+<!-- WhatsApp -->
+
+<a href="https://wa.me/923009348999" class="whatsapp">
     <i class="fab fa-whatsapp"></i>
 </a>
-<a href="#home" id="topBtn" class="top-btn">
+
+
+
+<!-- Scroll To Top -->
+
+<a href="#home" class="top-btn">
     <i class="fas fa-arrow-up"></i>
 </a>
+
+
+
+<!-- AOS -->
+
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+
+
+<!-- JavaScript -->
+
 <script src="script.js"></script>
+
 </body>
 </html>
